@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: toh-ctf-2025
+competition_id: toh-ctf
+year: 2025
+name: ToH 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-07-19'
+  end: '2025-07-20'
+statistics:
+  participant_count: 92
+  challenge_count: null
+references:
+- title: CTFtime event 2833
+  url: https://ctftime.org/event/2833/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ToH/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

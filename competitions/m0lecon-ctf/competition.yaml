@@ -1,0 +1,66 @@
+schema_version: '1.0'
+id: m0lecon-ctf
+name: m0leCon
+country: IT
+organizer:
+  name: pwnthem0le
+  website: https://www.polito.it/
+website: https://beginner.m0lecon.it/
+description: m0leCon is a capture-the-flag competition organised by pwnthem0le. The archive contains 7 edition(s), from 2020 to 2026.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/372/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1025
+  url: https://ctftime.org/event/1025/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1135
+  url: https://ctftime.org/event/1135/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1325
+  url: https://ctftime.org/event/1325/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1615
+  url: https://ctftime.org/event/1615/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1813
+  url: https://ctftime.org/event/1813/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1898
+  url: https://ctftime.org/event/1898/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2440
+  url: https://ctftime.org/event/2440/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2578
+  url: https://ctftime.org/event/2578/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2946
+  url: https://ctftime.org/event/2946/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3017
+  url: https://ctftime.org/event/3017/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/m0leCon
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

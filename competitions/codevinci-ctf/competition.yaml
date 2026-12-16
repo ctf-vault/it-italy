@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: codevinci-ctf
+name: CodeVinci
+country: IT
+organizer:
+  name: code-vinci
+  website: null
+website: https://challs.codevinci.it/
+description: CodeVinci is a capture-the-flag competition organised by code-vinci. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1225/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3101
+  url: https://ctftime.org/event/3101/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CodeVinci
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

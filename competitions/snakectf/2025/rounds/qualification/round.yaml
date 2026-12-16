@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: snakectf
+edition_year: 2025
+division_id: null
+name: Qualifiers
+original_name: 2025 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2025-08-29'
+  end: '2025-08-30'
+statistics:
+  challenge_count: 19
+  participant_count: 68
+references:
+- title: CTFtime event 2817
+  url: https://ctftime.org/event/2817/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/snakeCTF/2025/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

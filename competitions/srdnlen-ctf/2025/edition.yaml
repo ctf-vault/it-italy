@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: srdnlen-ctf-2025
+competition_id: srdnlen-ctf
+year: 2025
+name: Srdnlen 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-01-18'
+  end: '2025-01-19'
+statistics:
+  participant_count: 208
+  challenge_count: null
+references:
+- title: CTFtime event 2576
+  url: https://ctftime.org/event/2576/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Srdnlen/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

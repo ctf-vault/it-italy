@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: srdnlen-ctf-2023-main-bin-006
+name: Sweet_Sixteen
+slug: 006-sweet-sixteen
+original_name: Sweet_Sixteen
+competition_id: srdnlen-ctf
+edition_year: 2023
+division_id: null
+round_id: main
+category: bin
+original_category: bin
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/Srdnlen/2023/bin/Sweet_Sixteen
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

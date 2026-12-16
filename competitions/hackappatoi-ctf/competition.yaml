@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: hackappatoi-ctf
+name: Hackappatoi
+country: IT
+organizer:
+  name: Hackappatoi
+  website: https://cybersecurity.uniroma1.it/
+website: https://hctf.hackappatoi.com/
+description: Hackappatoi is a capture-the-flag competition organised by Hackappatoi. The archive contains 2 edition(s), from 2022 to 2023.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/870/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1815
+  url: https://ctftime.org/event/1815/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2163
+  url: https://ctftime.org/event/2163/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Hackappatoi
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

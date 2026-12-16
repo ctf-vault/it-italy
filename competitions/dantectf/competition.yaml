@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: dantectf
+name: DanteCTF
+country: IT
+organizer:
+  name: born2scan
+  website: null
+website: https://dantectf.it/
+description: DanteCTF is a capture-the-flag competition organised by born2scan. The archive contains 1 edition(s), from 2023 to 2023.
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/946/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2000
+  url: https://ctftime.org/event/2000/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DanteCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

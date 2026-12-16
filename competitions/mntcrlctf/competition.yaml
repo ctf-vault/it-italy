@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: mntcrlctf
+name: MntcrlCTF
+country: IT
+organizer:
+  name: M0NT3C4RL0
+  website: https://mntcrl.it/
+website: https://ctf.mntcrl.it/
+description: MntcrlCTF is a capture-the-flag competition organised by M0NT3C4RL0. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1583/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3282
+  url: https://ctftime.org/event/3282/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MntcrlCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
