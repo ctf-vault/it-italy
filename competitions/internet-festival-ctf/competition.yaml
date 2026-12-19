@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: internet-festival-ctf
+name: InternetFestival
+country: IT
+organizer:
+  name: fibonhack
+  website: null
+website: https://ifctf.fibonhack.it/
+description: InternetFestival is a capture-the-flag competition organised by fibonhack. The archive contains 1 edition(s), from 2023 to 2023.
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/880/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1855
+  url: https://ctftime.org/event/1855/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/InternetFestival
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
