@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: m0lecon-ctf-2025-beginner-crypto-002
+name: Small_RSA
+slug: 002-small-rsa
+original_name: Small_RSA
+competition_id: m0lecon-ctf
+edition_year: 2025
+division_id: null
+round_id: beginner
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/m0leCon/2025/Beginner/crypto/Small_RSA
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

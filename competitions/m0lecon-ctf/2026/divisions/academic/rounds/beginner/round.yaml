@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: beginner
+competition_id: m0lecon-ctf
+edition_year: 2026
+division_id: academic
+name: Beginner
+original_name: 2026 Beginner
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2025-11-29'
+  end: '2025-11-29'
+statistics:
+  challenge_count: 17
+  participant_count: 65
+references:
+- title: CTFtime event 3017
+  url: https://ctftime.org/event/3017/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/m0leCon/2026/Beginner
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

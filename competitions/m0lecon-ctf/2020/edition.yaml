@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: m0lecon-ctf-2020
+competition_id: m0lecon-ctf
+year: 2020
+name: m0leCon 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-05-22'
+  end: '2020-11-15'
+statistics:
+  participant_count: 105
+  challenge_count: null
+references:
+- title: CTFtime event 1135
+  url: https://ctftime.org/event/1135/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/m0leCon/2020/Finals
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1025
+  url: https://ctftime.org/event/1025/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/m0leCon/2020/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
