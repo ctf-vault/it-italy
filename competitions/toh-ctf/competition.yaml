@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: toh-ctf
+name: ToH
+country: IT
+organizer:
+  name: Tower of Hanoi
+  website: http://www.polimi.it/
+website: https://ctf.towerofhanoi.it/
+description: ToH is a capture-the-flag competition organised by Tower of Hanoi. The archive contains 1 edition(s), from 2025 to 2025.
+metadata:
+  established_year: 2025
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1345/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2833
+  url: https://ctftime.org/event/2833/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ToH
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
