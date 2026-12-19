@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: openecsc-ctf
+name: openECSC
+country: IT
+organizer:
+  name: ECSC2024
+  website: null
+website: https://openec.sc/
+description: openECSC is a capture-the-flag competition organised by ECSC2024. The archive contains 4 edition(s), from 2024 to 2025.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1084/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2305
+  url: https://ctftime.org/event/2305/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2354
+  url: https://ctftime.org/event/2354/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2355
+  url: https://ctftime.org/event/2355/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2940
+  url: https://ctftime.org/event/2940/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/openECSC
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
