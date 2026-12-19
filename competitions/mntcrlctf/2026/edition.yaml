@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: mntcrlctf-2026
+competition_id: mntcrlctf
+year: 2026
+name: MntcrlCTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-06-27'
+  end: '2026-06-28'
+statistics:
+  participant_count: 60
+  challenge_count: null
+references:
+- title: CTFtime event 3282
+  url: https://ctftime.org/event/3282/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MntcrlCTF/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
