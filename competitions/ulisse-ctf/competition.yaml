@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: ulisse-ctf
+name: Ulisse
+country: IT
+organizer:
+  name: UlisseLabBO
+  website: https://www.unibo.it/
+website: https://2025.ulis.se/
+description: Ulisse is a capture-the-flag competition organised by UlisseLabBO. The archive contains 1 edition(s), from 2025 to 2025.
+metadata:
+  established_year: 2025
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1263/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2735
+  url: https://ctftime.org/event/2735/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Ulisse
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
