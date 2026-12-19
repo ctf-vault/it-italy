@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: snakectf
+name: snakeCTF
+country: IT
+organizer:
+  name: MadrHacks
+  website: http://uniud.it/en
+website: https://2025.snakectf.org/
+description: snakeCTF is a capture-the-flag competition organised by MadrHacks. The archive contains 3 edition(s), from 2023 to 2025.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/994/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2158
+  url: https://ctftime.org/event/2158/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2418
+  url: https://ctftime.org/event/2418/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2817
+  url: https://ctftime.org/event/2817/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/snakeCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

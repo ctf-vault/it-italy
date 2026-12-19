@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: snakectf-2024
+competition_id: snakectf
+year: 2024
+name: snakeCTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-09-07'
+  end: '2024-09-08'
+statistics:
+  participant_count: 86
+  challenge_count: null
+references:
+- title: CTFtime event 2418
+  url: https://ctftime.org/event/2418/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/snakeCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
