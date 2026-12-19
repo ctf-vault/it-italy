@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: srdnlen-ctf
+name: Srdnlen
+country: IT
+organizer:
+  name: Srdnlen
+  website: https://www.unica.it/unica/
+website: https://ctf.srdnlen.it/
+description: Srdnlen is a capture-the-flag competition organised by Srdnlen. The archive contains 4 edition(s), from 2022 to 2026.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/840/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1766
+  url: https://ctftime.org/event/1766/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2129
+  url: https://ctftime.org/event/2129/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2576
+  url: https://ctftime.org/event/2576/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3043
+  url: https://ctftime.org/event/3043/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Srdnlen
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
