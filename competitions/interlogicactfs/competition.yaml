@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: interlogicactfs
+name: InterlogicaCTFs
+country: IT
+organizer:
+  name: Interlogica
+  website: null
+website: https://ctf.interlogica.ninja/
+description: InterlogicaCTFs is a capture-the-flag competition organised by Interlogica. The archive contains 1 edition(s), from 2024 to 2024.
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1065/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2301
+  url: https://ctftime.org/event/2301/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/InterlogicaCTFs
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.

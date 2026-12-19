@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: interlogicactfs-2024
+competition_id: interlogicactfs
+year: 2024
+name: InterlogicaCTFs 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-07-05'
+  end: '2024-07-07'
+statistics:
+  participant_count: 47
+  challenge_count: null
+references:
+- title: CTFtime event 2301
+  url: https://ctftime.org/event/2301/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/InterlogicaCTFs/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
