@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: pascalctf-2026
+competition_id: pascalctf
+year: 2026
+name: PascalCTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-01-31'
+  end: '2026-02-01'
+statistics:
+  participant_count: 224
+  challenge_count: null
+references:
+- title: CTFtime event 2767
+  url: https://ctftime.org/event/2767/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PascalCTF/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
